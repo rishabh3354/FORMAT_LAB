@@ -155,11 +155,24 @@
   <url type="vcs-browser">https://github.com/rishabh3354/FORMAT_LAB</url>
   <url type="bugtracker">https://github.com/rishabh3354/FORMAT_LAB/issues</url>
   <url type="contact">https://warlordsoftwares.com/contact-us/</url>
-  <url type="donation">https://www.paypal.me/rishabh3354/10</url>
+  <url type="donation">https://www.paypal.com/paypalme/rishabh3354/5</url>
   <update_contact>contact@warlordsoftwares.com</update_contact>
   <launchable type="desktop-id">com.warlordsoftwares.formatlab.desktop</launchable>
    <content_rating type="oars-1.1" />
   <releases>
+        <release version="2026.12.2" date="2026-12-02">
+			<description>
+				<p>New: Video encoding options - choose the codec (H.264, H.265, AV1, VP9 or keep the original), quality or bitrate, two-pass encoding and speed</p>
+				<p>New: Sound codec and channel choices, including AC-3, E-AC-3, TrueHD, FLAC and PCM, with surround sound up to 7.1 (5.1 for AC-3, E-AC-3 and TrueHD)</p>
+				<p>Converted videos no longer come out much larger than the original</p>
+				<p>HDR and 10-bit videos keep their colour depth</p>
+				<p>Scrolling over a list or slider no longer changes its value by accident</p>
+				<p>Fixed conversions failing after many files in a row ("too many open files")</p>
+				<p>Flatpak: videos convert even without the extra codecs installed, with a note on how to add them</p>
+				<p>Damaged or partly copied pictures can now be opened</p>
+				<p>Fixed thumbnails and conversions on Arch and Manjaro (AppImage), and other smaller errors</p>
+			</description>
+		</release>
         <release version="2026.11.3" date="2026-11-03">
 			<description>
 				<p>Files that can’t be opened (for example files dragged in from a folder the Flatpak version can’t reach) are now explained once, with how to add them, instead of failing one by one</p>

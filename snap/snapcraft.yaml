@@ -1,6 +1,6 @@
 name: formatlab
 base: core22
-version: '2026.11.3'
+version: '2026.12.2'
 summary: Convert Video, Audio and Images
 description: FormatLab is a powerful video, audio and image converter that supports 4K resolution and a wide range of formats and codecs.
 grade: stable
@@ -76,4 +76,3 @@ parts:
       mkdir -p ${SNAPCRAFT_PART_INSTALL}/bin
       cp FORMAT_LAB ${SNAPCRAFT_PART_INSTALL}/bin/formatlab
       chmod +x ${SNAPCRAFT_PART_INSTALL}/bin/formatlab
-
